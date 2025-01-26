@@ -1,3 +1,3 @@
 - Tutorial: https://www.baihezi.com/post/222628.html
-- Survey: [A Comprehensive Review of Retrieval-Augmented Generation (RAG): Key Challenges and Future Directions](https://arxiv.org/pdf/2410.12837)
+- Survey: [A Comprehensive Review of Retrieval-Augmented Generation (RAG): Key Challenges and Future Directions](https://arxiv.org/pdf/2410.12837)、https://www.explinks.com/blog/wx-overview-of-15-classic-rag-frameworks/
 - graphrag: https://www.cnblogs.com/fanzhidongyzby/p/18294348/ms-graphrag
